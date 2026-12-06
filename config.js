@@ -22,7 +22,7 @@ instalarContextoPremium()
 //   ['wa.me/@Sunkovv', 'Sunkovv', true]
 //   ['@Sunkovv', 'Sunkovv', true]
 global.owner = [
-  ['wa.me/@Sunkovv', 'Sunkovv', true]
+  ['51916441521', 'Sunkovv', true]
 ]
 
 //  ACA PON EL LID DEL OWNER DEL BOT PARA QUE TE HAGA CASO COMO OWNER EL BOT, USA EL COMANDO /ID EN TU 
